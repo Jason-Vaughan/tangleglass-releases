@@ -1,5 +1,12 @@
 {
   "version": "0.6.0-rc.5",
   "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.6.0-rc.5",
-  "notes": "Word formatting on the prompter, and the app reconnects by itself."
+  "notes": "Word formatting on the prompter, and the app reconnects by itself.",
+  "helpers": {
+    "windows-powerpoint": {
+      "version": "0.6.0-rc.5",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0-rc.5/TangleGlassHelper-Setup-0.6.0-rc.5.exe",
+      "sha256": "5fe6d764adb5273c08370962de1f5eeaf0043eaeb438135d9a8f7775c231d626"
+    }
+  }
 }
