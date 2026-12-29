@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0-rc.2",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.2",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.2/TangleGlass-Beta-0.7.0-rc.2-arm64.zip",
-  "notes": "Voice Follow: the script keeps up with your voice (press V). Also Keep on Top, a pause key for any app, and slower auto-scroll steps.",
+  "version": "0.7.0-rc.3",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.3",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.3/TangleGlass-Beta-0.7.0-rc.3-arm64.zip",
+  "notes": "Voice Follow keeps up better: what you say stays beside the tick mark, the page moves at your own pace, and it no longer gets stuck.",
   "helpers": {
     "windows-powerpoint": {
       "version": "0.7.0-rc.2",
