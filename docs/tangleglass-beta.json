@@ -5,9 +5,9 @@
   "notes": "Voice Follow: the script keeps up with your voice (press V). Also Keep on Top, a pause key for any app, and slower auto-scroll steps.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.6.0-rc.8",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0-rc.8/TangleGlassHelper-Setup-0.6.0-rc.8.exe",
-      "sha256": "022247ce3dbf24280cc4ef7c5f2009c1a641fa5973d63205a5decd5ebddf8ec8"
+      "version": "0.7.0-rc.2",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.2/TangleGlassHelper-Setup-0.7.0-rc.2.exe",
+      "sha256": "69fc99cde7fc2b5d11a8d2ccf5d9e610c220eb092df8ba546e522eaad677d31e"
     }
   }
 }
