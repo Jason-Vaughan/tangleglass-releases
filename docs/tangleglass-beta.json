@@ -1,13 +1,13 @@
 {
-  "version": "0.6.0-rc.6",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.6.0-rc.6",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0-rc.6/TangleGlass-Beta-0.6.0-rc.6-arm64.zip",
-  "notes": "Updates now install from inside the software.",
+  "version": "0.6.0-rc.7",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.6.0-rc.7",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0-rc.7/TangleGlass-Beta-0.6.0-rc.7-arm64.zip",
+  "notes": "A test of updating from inside the software.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.6.0-rc.6",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0-rc.6/TangleGlassHelper-Setup-0.6.0-rc.6.exe",
-      "sha256": "acb38f3cfa1f4cdf74c17d14e478f4b019f42cc3e2bf1c8de5560e2e84a6ed92"
+      "version": "0.6.0-rc.7",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0-rc.7/TangleGlassHelper-Setup-0.6.0-rc.7.exe",
+      "sha256": "58301dabb6f11805fc6a3bccb1aaceadfc9346816b5ffb04186bf820b567aeb9"
     }
   }
 }
