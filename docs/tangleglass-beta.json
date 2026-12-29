@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.4",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.4",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.4/TangleGlass-Beta-0.7.0-rc.4-arm64.zip",
-  "notes": "Space pauses Voice Follow reliably, even when held a little long, and B no longer flickers.",
+  "version": "0.7.0-rc.5",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.5",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.5/TangleGlass-Beta-0.7.0-rc.5-arm64.zip",
+  "notes": "Edit your Word script on the prompter with Cmd+E, and set the scroll speed in the menu. Saving in Word no longer takes the script off the prompter. Update the Windows helper too.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.2",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.2/TangleGlassHelper-Setup-0.7.0-rc.2.exe",
-      "sha256": "69fc99cde7fc2b5d11a8d2ccf5d9e610c220eb092df8ba546e522eaad677d31e"
+      "version": "0.7.0-rc.5",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.5/TangleGlassHelper-Setup-0.7.0-rc.5.exe",
+      "sha256": "e0125d4b6f6528790130923c5e47fec0555ed8e5b6f6e59d66375281edcb37c5"
     }
   }
 }
