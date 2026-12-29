@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0-rc.3",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.3",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.3/TangleGlass-Beta-0.7.0-rc.3-arm64.zip",
-  "notes": "Voice Follow keeps up better: what you say stays beside the tick mark, the page moves at your own pace, and it no longer gets stuck.",
+  "version": "0.7.0-rc.4",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.4",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.4/TangleGlass-Beta-0.7.0-rc.4-arm64.zip",
+  "notes": "Space pauses Voice Follow reliably, even when held a little long, and B no longer flickers.",
   "helpers": {
     "windows-powerpoint": {
       "version": "0.7.0-rc.2",
