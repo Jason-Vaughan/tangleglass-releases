@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.5",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.5",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.5/TangleGlass-Beta-0.7.0-rc.5-arm64.zip",
-  "notes": "Edit your Word script on the prompter with Cmd+E, and set the scroll speed in the menu. Saving in Word no longer takes the script off the prompter. Update the Windows helper too.",
+  "version": "0.7.0-rc.6",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.6",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.6/TangleGlass-Beta-0.7.0-rc.6-arm64.zip",
+  "notes": "Cmd+S now saves your edit to Word and saves the Word file. Save As in Word is followed, and an unsaved edit survives a crash. Update the Windows helper too.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.5",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.5/TangleGlassHelper-Setup-0.7.0-rc.5.exe",
-      "sha256": "e0125d4b6f6528790130923c5e47fec0555ed8e5b6f6e59d66375281edcb37c5"
+      "version": "0.7.0-rc.6",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.6/TangleGlassHelper-Setup-0.7.0-rc.6.exe",
+      "sha256": "eb93ba25f1e6ed6d6669817668498e489fd9573a78b810487b3faa9ff214417a"
     }
   }
 }
