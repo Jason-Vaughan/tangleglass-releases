@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.11",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.11",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.11/TangleGlass-Beta-0.7.0-rc.11-arm64.zip",
-  "notes": "A small window for the timer: Cmd+Shift+T opens and closes it. Set the time, start and pause there, and move it where you like. Update the Windows helper too.",
+  "version": "0.7.0-rc.12",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.12",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.12/TangleGlass-0.7.0-rc.12-arm64.zip",
+  "notes": "One TangleGlass for finished and test versions, and the time of day on the prompter.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.11",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.11/TangleGlassHelper-Setup-0.7.0-rc.11.exe",
-      "sha256": "c9793129a7bf0128ab9984380c89f09011bacaf6f8f699c07888681ef57cf485"
+      "version": "0.7.0-rc.12",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.12/TangleGlassHelper-Setup-0.7.0-rc.12.exe",
+      "sha256": "7be2f1107d9d9127e4fecb95a094958f802d503432be6f1262a0cfd7e3cad6ae"
     }
   }
 }
