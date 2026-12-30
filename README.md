@@ -4,7 +4,7 @@ TangleGlass is a live teleprompter for shows. It takes the speaker notes from a 
 
 **Website: [glass.tangleclaw.com](https://glass.tangleclaw.com)**
 
-This page holds the installers. The current versions are test versions.
+This page holds the installers.
 
 ## What to download
 

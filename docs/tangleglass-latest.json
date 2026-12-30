@@ -1,0 +1,13 @@
+{
+  "version": "0.6.0",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.6.0",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0/TangleGlass-0.6.0-arm64.zip",
+  "notes": "The first release of TangleGlass.",
+  "helpers": {
+    "windows-powerpoint": {
+      "version": "0.6.0",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.0/TangleGlassHelper-Setup-0.6.0.exe",
+      "sha256": "61b34671a3067099248e5bd1989304e3bf32b2bde390f5a76e0eef8743d6aa33"
+    }
+  }
+}
