@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.6",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.6",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.6/TangleGlass-Beta-0.7.0-rc.6-arm64.zip",
-  "notes": "Cmd+S now saves your edit to Word and saves the Word file. Save As in Word is followed, and an unsaved edit survives a crash. Update the Windows helper too.",
+  "version": "0.7.0-rc.7",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.7",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.7/TangleGlass-Beta-0.7.0-rc.7-arm64.zip",
+  "notes": "One click on Update now updates this Mac and the Windows helper, from the next version on. TangleGlass asks before it quits in the middle of a script.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.6",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.6/TangleGlassHelper-Setup-0.7.0-rc.6.exe",
-      "sha256": "eb93ba25f1e6ed6d6669817668498e489fd9573a78b810487b3faa9ff214417a"
+      "version": "0.7.0-rc.7",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.7/TangleGlassHelper-Setup-0.7.0-rc.7.exe",
+      "sha256": "c09d665907d6004a7627f90749d4d38f68606dbb17434e62b81015a9385a1ebc"
     }
   }
 }
