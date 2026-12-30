@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.8",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.8",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.8/TangleGlass-Beta-0.7.0-rc.8-arm64.zip",
-  "notes": "The new icon: a prompter leaning toward the reader. One click on Update updates this Mac and the Windows helper.",
+  "version": "0.7.0-rc.9",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.9",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.9/TangleGlass-Beta-0.7.0-rc.9-arm64.zip",
+  "notes": "Switch between PowerPoint and Word without quitting, and see how long your script still takes.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.8",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.8/TangleGlassHelper-Setup-0.7.0-rc.8.exe",
-      "sha256": "98f1e38ba198150d39b6c8c6b88b332dbad2fc45225a21a7a755e88eabb95ee5"
+      "version": "0.7.0-rc.9",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.9/TangleGlassHelper-Setup-0.7.0-rc.9.exe",
+      "sha256": "0bb5c5a276a5dde2772c96adb370b444400e04cbc4ce6add7a5bfe0d8f3578b9"
     }
   }
 }
