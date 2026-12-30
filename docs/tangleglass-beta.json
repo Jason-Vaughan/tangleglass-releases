@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.13",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.13",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.13/TangleGlass-0.7.0-rc.13-arm64.zip",
-  "notes": "Place the clock and the timer anywhere on the prompter, and set their size and opacity.",
+  "version": "0.7.0-rc.14",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.14",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.14/TangleGlass-0.7.0-rc.14-arm64.zip",
+  "notes": "Read a Word file on this Mac, with no second computer.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.13",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.13/TangleGlassHelper-Setup-0.7.0-rc.13.exe",
-      "sha256": "6d1e6639f99f728407a68042a48f06a07b2a144ebc021b08ab358c8f643cf41c"
+      "version": "0.7.0-rc.14",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.14/TangleGlassHelper-Setup-0.7.0-rc.14.exe",
+      "sha256": "f5fd625a159d8f30ad945e2c8168a144fe7c2fd9d4929038a44a9c4feda249f0"
     }
   }
 }
