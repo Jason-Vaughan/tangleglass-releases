@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.9",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.9",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.9/TangleGlass-Beta-0.7.0-rc.9-arm64.zip",
-  "notes": "Switch between PowerPoint and Word without quitting, and see how long your script still takes.",
+  "version": "0.7.0-rc.10",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.10",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.10/TangleGlass-Beta-0.7.0-rc.10-arm64.zip",
+  "notes": "A show timer on the prompter: press T to start and pause it. Set it up in the menu, under Timer and Time Left. Update the Windows helper too.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.9",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.9/TangleGlassHelper-Setup-0.7.0-rc.9.exe",
-      "sha256": "0bb5c5a276a5dde2772c96adb370b444400e04cbc4ce6add7a5bfe0d8f3578b9"
+      "version": "0.7.0-rc.10",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.10/TangleGlassHelper-Setup-0.7.0-rc.10.exe",
+      "sha256": "485dd0fc510d5a38d630ed5c909fcbda6a387e3cdcec07a1e030f8f2d62bcf3f"
     }
   }
 }
