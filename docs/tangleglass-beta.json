@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.14",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.14",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.14/TangleGlass-0.7.0-rc.14-arm64.zip",
-  "notes": "Read a Word file on this Mac, with no second computer.",
+  "version": "0.7.0-rc.16",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.16",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.16/TangleGlass-0.7.0-rc.16-arm64.zip",
+  "notes": "Edit a Word file on this Mac right on the prompter, and the script starts at the caret.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.14",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.14/TangleGlassHelper-Setup-0.7.0-rc.14.exe",
-      "sha256": "f5fd625a159d8f30ad945e2c8168a144fe7c2fd9d4929038a44a9c4feda249f0"
+      "version": "0.7.0-rc.16",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.16/TangleGlassHelper-Setup-0.7.0-rc.16.exe",
+      "sha256": "2709ad3344250f1726f9e0254711674e6317dab8c0cd304a9a924b00015a6b3b"
     }
   }
 }
