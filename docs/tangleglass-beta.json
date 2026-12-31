@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.17",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.17",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.17/TangleGlass-0.7.0-rc.17-arm64.zip",
-  "notes": "Edit on the prompter while the script is open in Word on the same Mac.",
+  "version": "0.7.0-rc.18",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.18",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.18/TangleGlass-0.7.0-rc.18-arm64.zip",
+  "notes": "Google Docs: open a script, also one shared with you, and edit it on the prompter.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.17",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.17/TangleGlassHelper-Setup-0.7.0-rc.17.exe",
-      "sha256": "3e5b6bd9600301ec6a2440e54a3da0bfd43c4dc4f1aa4931b5b86f3fe0b5a1ea"
+      "version": "0.7.0-rc.18",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.18/TangleGlassHelper-Setup-0.7.0-rc.18.exe",
+      "sha256": "c08d05af8689c2513f3aedcb0cc7792d77e456a58641774472a6ad68cbface36"
     }
   }
 }
