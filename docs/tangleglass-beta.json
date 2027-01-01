@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0-rc.18",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.18",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.18/TangleGlass-0.7.0-rc.18-arm64.zip",
-  "notes": "Google Docs: open a script, also one shared with you, and edit it on the prompter.",
+  "version": "0.7.0-rc.19",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.19",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.19/TangleGlass-0.7.0-rc.19-arm64.zip",
+  "notes": "Switch Mode asks before it closes your script, and then always gets you to the other mode.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.7.0-rc.18",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.18/TangleGlassHelper-Setup-0.7.0-rc.18.exe",
-      "sha256": "c08d05af8689c2513f3aedcb0cc7792d77e456a58641774472a6ad68cbface36"
+      "version": "0.7.0-rc.19",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0-rc.19/TangleGlassHelper-Setup-0.7.0-rc.19.exe",
+      "sha256": "b771df5416082710c3db3ea87940e32d2daf1ec6730fd4d6bd94479264784be9"
     }
   }
 }
