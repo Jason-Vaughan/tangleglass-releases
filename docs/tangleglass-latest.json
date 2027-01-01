@@ -1,13 +1,13 @@
 {
-  "version": "0.6.1",
-  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.6.1",
-  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.1/TangleGlass-0.6.1-arm64.zip",
-  "notes": "Turn on Beta updates in the menu and this app updates itself to the newest test version. Turn it off to go back.",
+  "version": "0.7.0",
+  "releaseUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0",
+  "url": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0/TangleGlass-0.7.0-arm64.zip",
+  "notes": "One Mac is enough: a Word file or a Google Doc on the prompter, edits there, Voice Follow and a timer.",
   "helpers": {
     "windows-powerpoint": {
-      "version": "0.6.1",
-      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.6.1/TangleGlassHelper-Setup-0.6.1.exe",
-      "sha256": "d4297be1bbbcbe0a3965d2243d9259d9ee01f39ab001c42562013a95aa538a55"
+      "version": "0.7.0",
+      "installerUrl": "https://github.com/Jason-Vaughan/tangleglass-releases/releases/download/v0.7.0/TangleGlassHelper-Setup-0.7.0.exe",
+      "sha256": "57544cd2c1fdc57a1e5c59fc13e377055b63eb71aa3686969e173b09d8ff6c56"
     }
   }
 }
